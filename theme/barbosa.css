@@ -20,11 +20,12 @@
   font-family: "Lexend", sans-serif;
   font-weight: initial;
 
-  --text: #090a0c;
-  --background: #f9f9fb;
-  --primary: #425cf0;
-  --secondary: #9da6d9;
-  --accent: #6a7ad2;
+  --text: #07080f;
+  --background: #fbfbfd;
+  --primary: #445ff0;
+  --secondary: #939fe1;
+  --accent: #6e7fdd;
+
 
 
   --weight-light: 300;
