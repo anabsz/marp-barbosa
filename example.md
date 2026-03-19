@@ -4,20 +4,17 @@ title: Logic and Computation
 author: Ana Barbosa
 keywords: marp, example, tutorial
 theme: barbosa
-class: style_a
 paginate: true
 _paginate: false
 footer: © 2025 Logic and Computation — Example Presentation
 math: katex
 ---
 
-<!-- _class: title -->
 # Logic and Computation
 
 Exploring Boolean operations, Python examples, and mathematical notation.
 
 ---
-<!-- _class: style_c-->
 
 # Table of Contents
 
@@ -30,7 +27,6 @@ Exploring Boolean operations, Python examples, and mathematical notation.
 
 ---
 
-<!-- _class: style_b -->
 # Introduction
 
 This presentation demonstrates slides with:
@@ -45,7 +41,6 @@ Everything is written in Markdown and styled with a custom Marp theme.
 ---
 <style scoped>section { font-size: 20px; }</style>
 
-<!-- _class: style_b -->
 # Long Text Section 📝
 
 In the field of computer science, **logic and computation** form the foundation upon which modern systems are built.
@@ -83,7 +78,6 @@ print(not a)    # NOT
 
 ---
 
-<!-- _class: style_b -->
 
 # Python Logic Example 💻
 
@@ -127,7 +121,6 @@ $$
 
 ---
 
-<!-- _class: style_c -->
 
 # Summary
 

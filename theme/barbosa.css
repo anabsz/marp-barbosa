@@ -15,18 +15,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
 /* Cascadia Code */
 @import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap');
-/* Montserrat */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
   font-family: "Lexend", sans-serif;
   font-weight: initial;
 
-  --text: #06080e;
-  --background: #fbfcfe;
-  --primary: #4264d1;
-  --secondary: #8199e9;
-  --accent: #486eea;
+  --text: #090a0c;
+  --background: #f9f9fb;
+  --primary: #425cf0;
+  --secondary: #9da6d9;
+  --accent: #6a7ad2;
+
 
   --weight-light: 300;
   --weight-regular: 400;
@@ -47,7 +46,9 @@ h1, h2, h3{
 a{
   color: var(--accent);
 }
-
+b, strong{
+  color: var(--primary);
+}
 pre, code{
   font-family: "Cascadia Code", monospace;
   font-weight: initial;
@@ -87,19 +88,3 @@ section.title h1 {
 section.title p {
   font-size: 1em;
 }
-
-section.style_a, section.style_b, section.style_c {
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-
-section.style_a{
-  background-image: url('https://raw.githubusercontent.com/dvanael/marp-barbosa/refs/heads/main/theme/tela_a.svg');
-}
-section.style_b{
-  background-image: url('https://raw.githubusercontent.com/dvanael/marp-barbosa/refs/heads/main/theme/tela_b.svg');
-}
-section.style_c{
-  background-image: url('https://raw.githubusercontent.com/dvanael/marp-barbosa/refs/heads/main/theme/tela_c.svg');
-}
-
