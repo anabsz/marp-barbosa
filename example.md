@@ -9,7 +9,7 @@ _paginate: false
 footer: © 2025 Logic and Computation — Example Presentation
 math: katex
 ---
-
+<!-- _class: title -->
 # Logic and Computation
 
 Exploring Boolean operations, Python examples, and mathematical notation.

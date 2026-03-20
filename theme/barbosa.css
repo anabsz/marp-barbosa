@@ -84,7 +84,7 @@ section.title h1, section.title p {
 }
 section.title h1 {
   font-size: 3em;
-  color: var(--accent)
+  color: var(--primary)
 }
 section.title p {
   font-size: 1em;
