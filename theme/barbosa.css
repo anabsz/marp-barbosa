@@ -9,83 +9,108 @@
  * @size 16:9 1280px 720px
  */
 
-@import 'default';
+@import "default";
 
-/* Lexend */
-@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
-/* Cascadia Code */
-@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap');
+/* IBM Plex Serif, Sans, Mono*/
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
 
 :root {
-  font-family: "Lexend", sans-serif;
-  font-weight: initial;
+    font-family: "IBM Plex Sans", serif;
+    font-weight: initial;
 
-  --text: #07080f;
-  --background: #fbfbfd;
-  --primary: #445ff0;
-  --secondary: #939fe1;
-  --accent: #6e7fdd;
+    --text: #07080f;
+    --background: #fbfbfd;
+    --primary: #445ff0;
+    --secondary: #939fe1;
+    --accent: #6e7fdd;
 
+    --weight-light: 300;
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semi-bold: 600;
+    --weight-bold: 700;
 
-
-  --weight-light: 300;
-  --weight-regular: 400;
-  --weight-medium: 500;
-  --weight-semi-bold: 600;
-  --weight-bold: 700;
+    --mb: 0.6rem;
 }
 
 body {
-  background-color: var(--background);
-  color: var(--text);
+    background-color: var(--background);
+    color: var(--text);
 }
 
-h1, h2, h3{
-  color: var(--primary)
+h1,
+h2,
+h3,
+h4 {
+    margin-bottom: var(--mb);
+    padding: 0;
+    color: var(--primary);
 }
 
-a{
-  color: var(--accent);
-}
-b, strong{
-  color: var(--primary);
-}
-pre, code{
-  font-family: "Cascadia Code", monospace;
-  font-weight: initial;
+p {
+    text-align: justify;
+    margin-bottom: var(--mb);
 }
 
-pre, code, table{
-  border: var(--secondary) solid 2px;
-  border-radius: 10px;
+a {
+    color: var(--accent);
 }
-th, td {
-  border: 2px solid grey;
+b,
+strong {
+    color: var(--primary);
 }
-table th{
-  border-bottom: 2px solid var(--secondary);
+pre,
+code {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: initial;
+}
+
+pre,
+code,
+table {
+    border: var(--secondary) solid 2px;
+    border-radius: 10px;
+}
+th,
+td {
+    border: 2px solid grey;
+}
+table th {
+    border-bottom: 2px solid var(--secondary);
+}
+
+figcaption {
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+header {
+    left: 2.75rem;
 }
 
 footer {
-  left: auto;
-  right: auto;
-  top: auto;
-  bottom: auto;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
 
-  /* Place to center-bottom */
-  bottom: 15px;
-  right: 0;
-  left: 0;
-  text-align: center;
+    /* Place to center-bottom */
+    bottom: 15px;
+    right: 0;
+    left: 0;
+    text-align: center;
 }
 
-section.title h1, section.title p {
-  text-align: center;
+section.title h1,
+section.title p {
+    text-align: center;
 }
 section.title h1 {
-  font-size: 3em;
-  color: var(--primary)
+    font-size: 3rem;
+    color: var(--primary);
 }
 section.title p {
-  font-size: 1em;
+    font-size: 1rem;
 }
